@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="css/style.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Encode+Sans:wght@100..900&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" rel="stylesheet">
+  
+  <title>Home</title>
+</head>
+<body>
+  <div class="wrapper">
+  <header class="main-header">
+    <div class="py-3 header-top">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-center">   
+          <div class="site-logo"> <span>Brand</span> Name </div>
+          <div class="search-wrapper"> 
+             <div class="dropdown">
+							<button class="btn dropdown-toggle" type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+								All Categories
+							</button>
+							<ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+								<li><a class="dropdown-item" href="#">Action</a></li>
+								<li><a class="dropdown-item" href="#">Another action</a></li>
+								<li><a class="dropdown-item" href="#">Something else here</a></li>
+							</ul>
+						</div>
+						 <input type="text" class="form-control" placeholder="Search Product Here...">
+						 <button class="search-btn"> <img src="images/lucide_search.svg" alt="search"> </button>
+					</div>
+          <div class="corner-box"> 
+              <ul class="list-unstyled d-flex gap-4 mb-0">
+                 <li> <a href="#"> <img src="images/users.svg" alt="user"> </a> </li>
+                 <li><a href="#"> <img src="images/heart.svg" alt="user"> </a></li>
+                 <li><a href="#"> <img src="images/shopping-bag.svg" alt="user"> <span class="counter"> 0 </span> </a></li>
+              </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+     <div class="navigation-wrapper">
+      <div class="container">
+            <div class="d-flex justify-content-between justify-content-md-start align-items-center gap-3">
+              <div class="categories-box py-3 ">
+                <i> <img src="images/menu.svg" alt="menu"> </i> Categories
+              </div>
+              <div>
+                <button class="mobile-menu-toggle" onclick="toggleMenu()">
+                   <i> <img src="images/menu.svg" alt="menu"> </i>
+                </button>
+                <nav class="navigation-menu main-nav" id="mainNav">
+                  <ul class="list-unstyled  mb-0">
+                    <li> <a href="#" class="active"> Home </a> </li>
+                    <li> <a href="#"> About </a> </li>
+                    <li> <a href="#"> Services </a> </li>
+                    <li> <a href="#"> Products </a> </li>
+                    <li> <a href="#"> Hot Deals </a> </li>
+                    <li> <a href="#"> Stores </a> </li>
+                    <li> <a href="#"> Contact us </a> </li>
+                  </ul>
+              </div>
+
+              <div class="Contact-corner ml-auto">
+                <ul class="list-unstyled d-flex gap-4 mb-0">
+                  <li> <a href="tel:+1234567890"> <img src="images/phone.svg" alt="phone"> +1 234 567 890 </a> </li>
+                  <li> <a href="mailto:info@example.com"> <img src="images/Group.svg" alt="mail"> info@example.com </a> </li>
+                </ul>
+              </div>
+
+          </div>
+      </div>
+     </div>
+  </header>
+<div class="hero-slider">
+    <div class="owl-carousel owl-theme hero-carousel">
+            <!-- Slide 1 -->
+			<div class="hero-slide">
+					<div class="container">
+							<div class="d-flex align-items-center flex-wrap">
+								<div class="hero-content">
+										<p class="hero-subtitle">Experience Ultimate Relaxation</p>
+										<h1 class="hero-title">Experience intelligent massage technology designed to relieve stress, restore balance, and elevate</h1>
+										<div class="hero-buttons">
+												<a href="#" class="btn-discover">
+														Discover More
+														<i class="fas fa-arrow-right"></i>
+												</a>
+													<a href="tel:+1123456799" class="btn-call">
+															<div class="call-icon">
+																	<i class="fas fa-phone-alt"></i>
+															</div>
+															+1-123-456-799
+													</a>
+										</div>
+								</div>
+						
+								<div class="hero-image">
+										<img src="images/hero-img.png" alt="hero image">
+								</div>
+							</div>
+					</div>
+			</div>
+
+			<!-- Slide 2 -->
+		  <div class="hero-slide">
+					<div class="container">
+							<div class="d-flex align-items-center flex-wrap">
+									<div class="hero-content">
+											<p class="hero-subtitle">Premium Comfort</p>
+											<h1 class="hero-title">Transform your daily routine with advanced wellness technology for ultimate comfort</h1>
+											<div class="hero-buttons">
+													<a href="#" class="btn-discover">
+															Discover More
+															<i class="fas fa-arrow-right"></i>
+													</a>
+													<a href="tel:+1123456799" class="btn-call">
+															<div class="call-icon">
+																	<i class="fas fa-phone-alt"></i>
+															</div>
+															+1-123-456-799
+													</a>
+											</div>
+									</div>
+									<div class="hero-image">
+											<img src="images/hero-img.png" alt="hero image">
+									</div>
+							</div>
+					</div>
+			</div>   
+
+			<!-- Slide 3 -->
+			<div class="hero-slide">
+					<div class="container">
+							<div class="d-flex align-items-center flex-wrap">
+								<div class="hero-content">
+										<p class="hero-subtitle">Wellness Redefined</p>
+										<h1 class="hero-title">Discover innovative solutions that bring relaxation and rejuvenation to your lifestyle</h1>
+										<div class="hero-buttons">
+												<a href="#" class="btn-discover">
+														Discover More
+														<i class="fas fa-arrow-right"></i>
+												</a>
+												<a href="tel:+1123456799" class="btn-call">
+															<div class="call-icon">
+																	<i class="fas fa-phone-alt"></i>
+															</div>
+															+1-123-456-799
+													</a>
+										</div>
+								</div>
+								<div class="hero-image">
+											<img src="images/hero-img.png" alt="hero image">
+								</div>
+							</div>
+					</div>
+			</div>  
+        </div>
+</div>
+
+<section class="section-gap ">
+  <div class="container">
+     <div class="row">
+      <div class="col-lg-6">
+         <img class="img-fluid" src="images/aboutus.png" alt="About Us">
+      </div>
+      <div class="col-lg-6">
+         <div class="d-flex flex-column about-content-wraper">
+            <span class="about-title"> About Us </span>
+            <h2>Discover Our Passion for Relaxation Excellence</h2>
+            <p> It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English.</p>
+            <div class="d-flex justify-content-start flex-column flex-md-row aboutus-icon-wrapper">
+               <div class="aboutus-icon-box">
+                  <div class="aboutus-icon-box-icon">
+                    <img src="images/settings.svg"/>
+                  </div>
+                  <span>Expert<br/> Craftsmanship</span>
+                </div>
+                <div class="aboutus-icon-box">
+                  <div class="aboutus-icon-box-icon">
+                    <img src="images/users-round.svg"/>
+                  </div>
+                  <span>Customer<br/> Focused</span>
+                </div>
+            </div>
+            <div class="about-feature-list">
+                <ul class="list-unstyled">
+                    <li> 
+                      <span> <img src="images/check.svg" alt="check"> </span> 
+                      <span> Crafted with precision and refined detailing in every design.</span>
+                    </li> 
+                    <li> 
+                      <span><img src="images/check.svg" alt="check"> </span>
+                      <span>satisfaction and well-being guide everything we do. </span> </li>
+
+                    <li> 
+                      <span><img src="images/check.svg" alt="check"> </span>
+                      <span> Built for enduring comfort, elegance, and long-term durability. </span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="btn-block">
+              <a href="#" class="btn btn-know-more"> Know More <span> <i class="fas fa-arrow-right"></i> </a>
+            </div>
+         </div>
+      </div>
+  </div>
+</section>
+
+<section class="demo-section">
+  <div class="container">
+    <div class="demo-box">
+      <div class="demo-content">
+        <div class="demo-title"> BOOK DEMO </div>
+        <p> 
+          Indulge in unmatched relaxation and superior comfort. Designed to be the perfect addition to both home and office spaces.</p>
+        <div class="btn-block">
+          <a href="#" class="btn btn-know-more"> Book A Demo <i class="fas fa-arrow-right"></i> </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+ <section class="products-section  section-gap">
+    <div class="container">
+      <div class="section-heading text-center mb-5">
+          <h2>Top Selling Products</h2>
+          <p>Browse the collection of our new products, You will definitely find what you are looking for.</p>
+      </div>
+
+     <div class="products-grid">
+            <!-- Foot Massager -->
+            <div class="product-card">
+                <img src="images/pro-01.png" alt="Foot Massager" class="product-image">
+                <div class="product-overlay">
+                    <h3 class="product-title">Foot Massager</h3>
+                    <p class="product-subtitle">A whole new way to put your feetup</p>
+                    <a href="#" class="shop-btn">Shop Now</a>
+                </div>
+            </div>
+
+            <!-- Eye Massager -->
+            <div class="product-card">
+                <img src="images/pro-02.png" alt="Eye Massager" class="product-image">
+                <div class="product-overlay">
+                    <h3 class="product-title">Eye Massager</h3>
+                    <p class="product-subtitle">Blink into Bliss</p>
+                    <a href="#" class="shop-btn">Shop Now</a>
+                </div>
+            </div>
+
+            <!-- Neck Massager -->
+            <div class="product-card">
+                <img src="images/pro-03.png" alt="Neck Massager" class="product-image">
+                <div class="product-overlay">
+                    <h3 class="product-title">Neck Massager</h3>
+                    <p class="product-subtitle">Get Hugged by Baymax!</p>
+                    <a href="#" class="shop-btn">Shop Now</a>
+                </div>
+            </div>
+
+            <!-- Massage Cushion -->
+            <div class="product-card">
+                <img src="images/pro-04.png" alt="Massage Cushion" class="product-image">
+                <div class="product-overlay">
+                    <h3 class="product-title">Massage Cushion</h3>
+                    <p class="product-subtitle">Mini Massage Chair</p>
+                    <a href="#" class="shop-btn">Shop Now</a>
+                </div>
+            </div>
+
+            <!-- Massage Chair -->
+            <div class="product-card large">
+                <img src="images/pro-05.png" alt="Massage Chair" class="product-image">
+                <div class="product-overlay">
+                    <h3 class="product-title">Massage Chair</h3>
+                    <p class="product-subtitle">Command your wellbeing</p>
+                    <a href="#" class="shop-btn">Shop Now</a>
+                </div>
+            </div>
+        </div>
+      
+
+      
+    </div>
+  </section>
+
+  <section class="feature-explore-section">
+    <div class="container" style="z-index: 999; position: relative;">
+
+      <div class="section-heading mb-5">
+          <h2>EXPLORE FEATURE WITH US</h2>
+          <p>Quick, Reliable Solutions Delivered with Care</p>
+
+      </div>
+
+        <div class="features-grid">
+                <!-- Feature 1: Feel Great Guarantee -->
+                <div class="feature-card">
+                    <div class="icon-wrapper">
+                        <img src="images/guarantee-certificate .svg" alt="guarantee">
+                    </div>
+                    <h3 class="feature-title">Feel Great Guarantee</h3>
+                    <p class="feature-description">Backed by our industry leading 60-Day Guarantee</p>
+                </div>
+
+                <!-- Feature 2: Aftersales Service -->
+                <div class="feature-card">
+                    <div class="icon-wrapper">
+                       <img src="images/shield.svg" alt="aftersales">
+                    </div>
+                    <h3 class="feature-title">Aftersales Service</h3>
+                    <p class="feature-description">Exceptional aftercare with 5-Year Warranty</p>
+                </div>
+
+                <!-- Feature 3: Interest Free -->
+                <div class="feature-card">
+                    <div class="icon-wrapper">
+                        <img src="images/rate.svg" alt="interest free">
+                    </div>
+                    <h3 class="feature-title">Interest Free</h3>
+                    <p class="feature-description">We offer interest free financing plans to help you get your massage chair.</p>
+                </div>
+
+                <!-- Feature 4: Premium Delivery -->
+                <div class="feature-card">
+                    <div class="icon-wrapper">
+                        <img src="images/cash-on-delivery.svg" alt="premium delivery">
+                    </div>
+                    <h3 class="feature-title">Premium Delivery</h3>
+                    <p class="feature-description">Express delivery and white glove installation</p>
+                </div>
+            </div>
+    </div>
+  </section>
+
+
+  <section class="testimonial-section section-gap">
+    <div class="container">
+      <div class="section-header">
+                <p class="section-subtitle">Our Testimonial</p>
+                <h2 class="section-title">What Our Clients Says</h2>
+                <p class="section-description">
+                    Nullam posuere eros ex, vitae consequat ipsum semper cursus. In ut commodo eros.
+                    Vestibulum sed elit id orci rhoncus. Duis quis nunc eu augue efficitur suscipit.
+                </p>
+            </div>
+      <div class="owl-carousel owl-theme testimonial-carousel">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <div class="client-info">
+                        <div class="client-avatar">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop" alt="Jina Nilson">
+                        </div>
+                        <div class="client-details">
+                            <h4>Jina Nilson</h4>
+                            <p>Client</p>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">
+                        "Phasellus aliquam quis lorem amet dapibus feugiat vitae purus vitae efficitur. Vestibulum sed elit id orci rhoncus ultricies. Morbi vitae semper consequat ipsum semper quam".
+                    </p>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <div class="client-info">
+                        <div class="client-avatar">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&h=200&fit=crop" alt="Sarah Johnson">
+                        </div>
+                        <div class="client-details">
+                            <h4>Sarah Johnson</h4>
+                            <p>Client</p>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">
+                        "Phasellus aliquam quis lorem amet dapibus feugiat vitae purus vitae efficitur. Vestibulum sed elit id orci rhoncus ultricies. Morbi vitae semper consequat ipsum semper quam".
+                    </p>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <div class="client-info">
+                        <div class="client-avatar">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&h=200&fit=crop" alt="Mike Chen">
+                        </div>
+                        <div class="client-details">
+                            <h4>Mike Chen</h4>
+                            <p>Client</p>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">
+                        "Phasellus aliquam quis lorem amet dapibus feugiat vitae purus vitae efficitur. Vestibulum sed elit id orci rhoncus ultricies. Morbi vitae semper consequat ipsum semper quam".
+                    </p>
+                </div>
+
+                <!-- Testimonial 4 -->
+                <div class="testimonial-card">
+                    <div class="client-info">
+                        <div class="client-avatar">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&h=200&fit=crop" alt="Emma Wilson">
+                        </div>
+                        <div class="client-details">
+                            <h4>Emma Wilson</h4>
+                            <p>Client</p>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">
+                        "Phasellus aliquam quis lorem amet dapibus feugiat vitae purus vitae efficitur. Vestibulum sed elit id orci rhoncus ultricies. Morbi vitae semper consequat ipsum semper quam".
+                    </p>
+                </div>
+
+                <!-- Testimonial 5 -->
+                <div class="testimonial-card">
+                    <div class="client-info">
+                        <div class="client-avatar">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&h=200&fit=crop" alt="David Brown">
+                        </div>
+                        <div class="client-details">
+                            <h4>David Brown</h4>
+                            <p>Client</p>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">
+                        "Phasellus aliquam quis lorem amet dapibus feugiat vitae purus vitae efficitur. Vestibulum sed elit id orci rhoncus ultricies. Morbi vitae semper consequat ipsum semper quam".
+                    </p>
+                </div>
+            </div>
+    </div>
+  </section>
+
+   <!-- Services Info Section -->
+<section class="services-info-section">
+    <div class="container">
+        <div class="row g-4">
+            <!-- Service Info 1: Free Shipping -->
+            <div class="col-lg-3 col-md-6">
+                <div class="service-info-item">
+                    <div class="service-info-icon">
+                        <img src="images/rocket.svg" alt="free shipping">
+                    </div>
+                    <div class="service-info-content">
+                        <h5>Free Shipping</h5>
+                        <p>Free shipping on all order</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service Info 2: Support 24/7 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="service-info-item">
+                    <div class="service-info-icon">
+                        <img src="images/headphones.svg" alt="support 24/7">
+                    </div>
+                    <div class="service-info-content">
+                        <h5>Support 24/7</h5>
+                        <p>Contact us 24 hours a day</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service Info 3: 100% Money Back -->
+            <div class="col-lg-3 col-md-6">
+                <div class="service-info-item">
+                    <div class="service-info-icon">
+                        <img src="images/undo.svg" alt="100% money back">
+                    </div>
+                    <div class="service-info-content">
+                        <h5>100% Money Back</h5>
+                        <p>You have 30 days to Return</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service Info 4: Payment Secure -->
+            <div class="col-lg-3 col-md-6">
+                <div class="service-info-item">
+                    <div class="service-info-icon">
+                        <img src="images/gift.svg" alt="payment secure">
+                    </div>
+                    <div class="service-info-content">
+                        <h5>Payment Secure</h5>
+                        <p>We ensure secure payment</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Footer Section -->
+<footer class="footer-section">
+    <div class="container">
+        <div class="row">
+            <!-- Brand Column -->
+            <div class="col-lg-3 col-md-6">
+                <div class="footer-brand">
+                    <h3>Brand Logo</h3>
+                    <p>Phasellus aliquam quis lorem amet dapibus feugiat vitae purus vitae efficitur. Vestibulum sed elit id orci rhoncus ultricies. Morbi vitae semper consequat ipsum semper quam.</p>
+                    <div class="social-section">
+                        <h5 class="social-title">Follow us:</h5>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="social-icon">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-icon">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="social-icon">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Resources Column -->
+            <div class="col-lg-3 col-md-6">
+                <div class="footer-column">
+                    <h4 class="footer-title">Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Compare Massage Chairs</a></li>
+                        <li><a href="#">Start a Quiz</a></li>
+                        <li><a href="#">Interest Free</a></li>
+                        <li><a href="#">Buying Guide</a></li>
+                        <li><a href="#">Blogs</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Local Partner</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Customer Services Column 1 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="footer-column">
+                    <h4 class="footer-title">Customer Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Warranty</a></li>
+                        <li><a href="#">Free Shipping</a></li>
+                        <li><a href="#">Return Policy</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Conditions Of Use</a></li>
+                        <li><a href="#">7 Days Money Back Guarantee</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Customer Services Column 2 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="footer-column">
+                    <h4 class="footer-title">Customer Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Warranty</a></li>
+                        <li><a href="#">Free Shipping</a></li>
+                        <li><a href="#">Return Policy</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Conditions Of Use</a></li>
+                        <li><a href="#">7 Days Money Back Guarantee</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <p>© 2026 All rights reserved. <a href="#">Terms & Conditions</a> | <a href="#">Privacy Policy</a></p>
+        </div>
+    </div>
+</footer>
+
+  </div>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+
+    <script>
+         // Hero Carousel
+        $(document).ready(function(){
+            $('.hero-carousel').owlCarousel({
+                loop: true,
+                margin: 0,
+                nav: false,
+                dots: true,
+                items: 1,
+                autoplay: true,
+                autoplayTimeout: 6000,
+                autoplayHoverPause: true,
+                smartSpeed: 1000,
+                animateOut: 'fadeOut',
+                animateIn: 'fadeIn'
+            });
+        });
+         // Mobile Menu Toggle
+        function toggleMenu() {
+            const nav = document.getElementById('mainNav');
+            nav.classList.toggle('active');
+        }
+
+        // Sticky Header Effect
+        let lastScroll = 0;
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('.main-header');
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll > 100) {
+                header.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.2)';
+            } else {
+                header.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.1)';
+            }
+            
+            lastScroll = currentScroll;
+        });
+    </script>
+    <script>
+        $(document).ready(function(){
+            $('.testimonial-carousel').owlCarousel({
+                loop: true,
+                margin: 0,
+                nav: false,
+                dots: true,
+                autoplay: true,
+                autoplayTimeout: 5000,
+                autoplayHoverPause: true,
+                smartSpeed: 800,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    768: {
+                        items: 2
+                    },
+                    992: {
+                        items: 3
+                    }
+                }
+            });
+
+            // Add hover effect on testimonial cards
+            $('.testimonial-card').hover(
+                function() {
+                    $(this).find('.client-avatar').css('transform', 'scale(1.1) rotate(5deg)');
+                },
+                function() {
+                    $(this).find('.client-avatar').css('transform', 'scale(1) rotate(0deg)');
+                }
+            );
+        });
+    </script>
+</body>
+</html>
